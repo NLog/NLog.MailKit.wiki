@@ -12,7 +12,6 @@ and config options can be found here: https://github.com/NLog/NLog/wiki/Mail-Tar
 
 Currently not implemented:
 
-- Encoding
 - PickupDirectory
 - NTLM auth
 
